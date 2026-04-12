@@ -1,0 +1,11 @@
+{
+  "name": "prd-skill",
+  "description": "产品经理 PRD 生成与优化 skill:从自然语言描述生成结构化 PRD,或对现有 PRD 通过澄清问题补全模糊点。",
+  "version": "0.1.0",
+  "author": {
+    "name": "xu4wang",
+    "url": "https://github.com/xu4wang"
+  },
+  "homepage": "https://github.com/xu4wang/prd-skill",
+  "license": "MIT"
+}
