@@ -15,8 +15,11 @@
 
 ```
 /plugin marketplace add xu4wang/prd-skill
-/plugin install prd-skill@prd-skill
+/plugin install prd@prd-skill
 ```
+
+- 第一条命令添加 marketplace(仓库根目录的 `.claude-plugin/marketplace.json` 会被识别为名为 `prd-skill` 的 marketplace)
+- 第二条命令从该 marketplace 安装 `prd` 这个 plugin,语法 `<plugin>@<marketplace>`
 
 安装后在对话中直接使用:
 
